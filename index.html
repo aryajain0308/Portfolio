@@ -1,216 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Arya Jain | Software Developer Portfolio</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-color: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent-color: #38bdf8;
-            --accent-hover: #0284c7;
-        }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(15, 23, 42, 0.9);
-            backdrop-filter: blur(8px);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 5%;
-            z-index: 1000;
-            border-bottom: 1px solid #334155;
-        }
-
-        nav .logo {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: var(--accent-color);
-        }
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 1.5rem;
-        }
-
-        nav a {
-            color: var(--text-color);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: var(--accent-color);
-        }
-
-        /* Layout */
-        section {
-            padding: 5rem 10% 3rem;
-            min-height: 80vh;
-        }
-
-        .section-title {
-            font-size: 2rem;
-            margin-bottom: 1.5rem;
-            color: var(--accent-color);
-            border-bottom: 2px solid var(--accent-color);
-            display: inline-block;
-        }
-
-        /* Home Section */
-        #home {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: flex-start;
-            min-height: 100vh;
-        }
-
-        #home h1 {
-            font-size: 3.5rem;
-            margin-bottom: 0.5rem;
-        }
-
-        #home h2 {
-            font-size: 1.8rem;
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-        }
-
-        #home p {
-            max-width: 600px;
-            margin-bottom: 1.5rem;
-            color: var(--text-muted);
-        }
-
-        .btn {
-            display: inline-block;
-            background-color: var(--accent-color);
-            color: #0f172a;
-            padding: 0.75rem 1.5rem;
-            border-radius: 5px;
-            font-weight: bold;
-            text-decoration: none;
-            transition: background-color 0.3s;
-        }
-
-        .btn:hover {
-            background-color: var(--accent-hover);
-        }
-
-        /* About Section */
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .card {
-            background-color: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 8px;
-            border: 1px solid #334155;
-        }
-
-        .card h3 {
-            margin-bottom: 0.5rem;
-            color: var(--accent-color);
-        }
-
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-            margin-top: 0.5rem;
-        }
-
-        .skill-tag {
-            background-color: #334155;
-            padding: 0.3rem 0.6rem;
-            border-radius: 4px;
-            font-size: 0.85rem;
-        }
-
-        /* Projects Section */
-        .project-card {
-            background-color: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 8px;
-            margin-bottom: 1.5rem;
-            border-left: 4px solid var(--accent-color);
-        }
-
-        .project-card h3 {
-            font-size: 1.4rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .project-card p {
-            color: var(--text-muted);
-            margin-bottom: 1rem;
-        }
-
-        /* Contact Form */
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            max-width: 600px;
-            background-color: var(--card-bg);
-            padding: 2rem;
-            border-radius: 8px;
-        }
-
-        form input, form textarea {
-            width: 100%;
-            padding: 0.8rem;
-            border-radius: 4px;
-            border: 1px solid #334155;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-        }
-
-        form button {
-            cursor: pointer;
-            border: none;
-        }
-
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            background-color: var(--card-bg);
-            color: var(--text-muted);
-            font-size: 0.9rem;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
     <!-- Navigation -->
     <nav>
         <div class="logo">Arya Jain</div>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About Me</a></li>
@@ -219,25 +24,47 @@
         </ul>
     </nav>
 
+
     <!-- Home Section -->
     <section id="home">
+
         <h1>Hi, I'm Arya Jain</h1>
+
         <h2>Software Developer & Computer Science Student</h2>
-        <p>Passionate about building responsive, user-friendly software applications, leading technical innovations, and exploring full-stack solutions.</p>
+
+        <p>
+            Passionate about building responsive, user-friendly software
+            applications, leading technical innovations, and exploring
+            full-stack solutions.
+        </p>
+
         <a href="#projects" class="btn">View My Work</a>
+
     </section>
+
 
     <!-- About Me Section -->
     <section id="about">
+
         <h2 class="section-title">About Me</h2>
-        <p style="margin-bottom: 1.5rem; color: var(--text-muted);">
-            I am a Computer Science undergraduate at Savitribai Phule Pune University with a CGPA of 8.5. I specialize in software development, having practical experience as a Software Developer Intern at CodSoft and leading technical project teams.
+
+        <p class="about-text">
+            I am a Computer Science undergraduate at Savitribai Phule Pune
+            University with a CGPA of 8.5. I specialize in software development,
+            having practical experience as a Software Developer Intern at
+            CodSoft and leading technical project teams.
         </p>
 
+
         <div class="grid-container">
+
+            <!-- Skills -->
             <div class="card">
+
                 <h3>Skills</h3>
+
                 <p><strong>Languages:</strong></p>
+
                 <div class="skill-list">
                     <span class="skill-tag">JavaScript</span>
                     <span class="skill-tag">C++</span>
@@ -245,91 +72,215 @@
                     <span class="skill-tag">HTML</span>
                     <span class="skill-tag">CSS</span>
                 </div>
-                <p style="margin-top:0.8rem;"><strong>Frameworks & Databases:</strong></p>
+
+
+                <p class="category-title">
+                    <strong>Frameworks & Databases:</strong>
+                </p>
+
                 <div class="skill-list">
                     <span class="skill-tag">Flask</span>
                     <span class="skill-tag">SQL</span>
                     <span class="skill-tag">DBMS</span>
                 </div>
-                <p style="margin-top:0.8rem;"><strong>Tools:</strong></p>
+
+
+                <p class="category-title">
+                    <strong>Tools:</strong>
+                </p>
+
                 <div class="skill-list">
                     <span class="skill-tag">Git</span>
                     <span class="skill-tag">GitHub</span>
                     <span class="skill-tag">VS Code</span>
                 </div>
+
             </div>
 
+
+            <!-- Education & Experience -->
             <div class="card">
+
                 <h3>Education & Experience</h3>
-                <p><strong>Savitribai Phule Pune University</strong></p>
-                <p style="color: var(--text-muted);">B.S. in Computer Science (CGPA: 8.5)</p>
+
+                <p>
+                    <strong>Savitribai Phule Pune University</strong>
+                </p>
+
+                <p class="muted-text">
+                    B.S. in Computer Science (CGPA: 8.5)
+                </p>
+
                 <br>
-                <p><strong>Software Developer Intern</strong> - CodSoft</p>
-                <p style="color: var(--text-muted);">Aug 2024 – Sep 2024</p>
-                <p style="font-size:0.9rem; color: var(--text-muted);">Developed 3 responsive web projects utilizing HTML, CSS, and JavaScript.</p>
+
+                <p>
+                    <strong>Software Developer Intern</strong> - CodSoft
+                </p>
+
+                <p class="muted-text">
+                    Aug 2024 – Sep 2024
+                </p>
+
+                <p class="small-muted-text">
+                    Developed 3 responsive web projects utilizing HTML,
+                    CSS, and JavaScript.
+                </p>
+
             </div>
 
+
+            <!-- Certifications -->
             <div class="card">
+
                 <h3>Certifications & Achievements</h3>
-                <ul style="padding-left: 1.2rem; color: var(--text-muted);">
-                    <li>Published Research Paper in IJCRT (Vol 13, Issue 4, April 2025 - Impact Factor: 7.97)</li>
+
+                <ul class="certification-list">
+                    <li>
+                        Published Research Paper in IJCRT
+                        (Vol 13, Issue 4, April 2025 -
+                        Impact Factor: 7.97)
+                    </li>
+
                     <li>Web Development – CodSoft</li>
+
                     <li>AI in Digital Marketing – IIDE</li>
+
                     <li>OOPs using Python – Great Learning</li>
                 </ul>
+
             </div>
+
         </div>
+
     </section>
+
 
     <!-- Projects Section -->
     <section id="projects">
+
         <h2 class="section-title">Projects</h2>
 
+
+        <!-- Event At Ease -->
         <div class="project-card">
+
             <h3>Event At Ease</h3>
-            <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Flask, SQL</p>
-            <p>A Centralized Event Management System designed to streamline campus event communication and student engagement. Features include secure login, real-time notifications, event categorization, and online registrations. Associated with a published research paper in IJCRT.</p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                HTML, CSS, JavaScript, Flask, SQL
+            </p>
+
+            <p>
+                A Centralized Event Management System designed to streamline
+                campus event communication and student engagement.
+                Features include secure login, real-time notifications,
+                event categorization, and online registrations.
+                Associated with a published research paper in IJCRT.
+            </p>
+
             <div class="skill-list">
-                <a href="https://github.com" target="_blank" class="skill-tag" style="text-decoration:none; color: var(--accent-color);">GitHub Repo</a>
+
+                <a href="https://github.com"
+                   target="_blank"
+                   class="skill-tag project-link">
+                    GitHub Repo
+                </a>
+
             </div>
+
         </div>
 
+
+        <!-- Digital Twin -->
         <div class="project-card">
+
             <h3>Digital Twin - Auralith</h3>
-            <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Flask, SQL</p>
-            <p>Innovative solution developed for the PCCOE International Grand Challenge (Indradhanu). Led Team Auralith through research, prototype design, task allocation, and full-stack implementation.</p>
+
+            <p>
+                <strong>Tech Stack:</strong>
+                HTML, CSS, JavaScript, Flask, SQL
+            </p>
+
+            <p>
+                Innovative solution developed for the PCCOE International
+                Grand Challenge (Indradhanu). Led Team Auralith through
+                research, prototype design, task allocation, and
+                full-stack implementation.
+            </p>
+
             <div class="skill-list">
-                <a href="https://github.com" target="_blank" class="skill-tag" style="text-decoration:none; color: var(--accent-color);">GitHub Repo</a>
+
+                <a href="https://github.com"
+                   target="_blank"
+                   class="skill-tag project-link">
+                    GitHub Repo
+                </a>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Contact Form -->
+
+    <!-- Contact Section -->
     <section id="contact">
+
         <h2 class="section-title">Get In Touch</h2>
-        <p style="margin-bottom: 1rem; color: var(--text-muted);">
-            Email: aryajain0308@gmail.com | Phone: +91 9156156883<br>
+
+        <p class="contact-info">
+            Email: aryajain0308@gmail.com |
+            Phone: +91 9156156883
+            <br>
             Location: Achalpur, Paratwada, Amravati, Maharashtra, India
         </p>
 
+
         <form id="contactForm">
-            <input type="text" id="name" placeholder="Your Name" required>
-            <input type="email" id="email" placeholder="Your Email" required>
-            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                rows="5"
+                placeholder="Your Message"
+                required
+            ></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
         </form>
+
     </section>
 
+
+    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Arya Jain. All rights reserved.</p>
+
+        <p>
+            &copy; 2026 Arya Jain. All rights reserved.
+        </p>
+
     </footer>
 
-    <script>
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Thank you for reaching out! This message form is currently running as a static demonstration.');
-            this.reset();
-        });
-    </script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
 </body>
 </html>
